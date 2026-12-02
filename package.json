@@ -1,0 +1,24 @@
+{
+  "name": "booth-frame-lab",
+  "version": "1.0.1",
+  "description": "Booth frame layout",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "turf",
+    "gis",
+    "geojson",
+    "extent"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "tape": "^3.5.0"
+  },
+  "dependencies": {
+    "turf-distance": "^1.0.0",
+    "turf-midpoint": "^1.0.0",
+    "turf-point": "^2.0.0"
+  }
+}
